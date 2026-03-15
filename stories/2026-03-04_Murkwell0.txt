@@ -96,7 +96,7 @@ In their early lives in the colonies, Wisp and the other Color Kids had never se
 
 Those who had used magic to extend their lives while beyond native limits, once deprived of regular consumption of Star Sprinkles, would soon pass on. As with the sprites, their bodies had become physically dependent on the regular consumption of Star Sprinkles. But, over thousands of years, particularly among heavy magic users, this process would slowly change their appearance into something almost unrecognizable. However, with access to abundant color crystals on the homeworld, those like the Old Man could still create enough to sustain themselves.
 
-He looked to her almost more like some sort of supernatural monster, and she responded in turn. She let out a yell as he got up from the chair and began to move around, towering over her in the small room. As, he approached, he tried to reach out and grab her. Without any hesitation she hit her color belt, but without a clear intent for what she wanted to happen, the rainbow hit him head-on and at this range partly blew him apart and sent his now detached arm flying across the room. He immediately collapsed with a large volume of blood pouring out onto the floor. It was at this moment when she realized what had happened and what she had just done.
+He looked to her almost more like some sort of supernatural monster, and she responded in turn. She let out a yell as he got up from the chair and began to move around, towering over her in the small room. As, he approached, he tried to reach out and grab her. Without any hesitation she used her color belt, but without a clear intent for what she wanted to happen, the rainbow hit him head-on and at this range partly blew him apart and sent his now detached arm flying across the room. He immediately collapsed with a large volume of blood pouring out onto the floor. It was at this moment when she realized what had happened and what she had just done.
 
 Wisp then let out a scream, and collapsed in tears as the Old Man laid there dying in front of her.
 
@@ -108,6 +108,24 @@ Red Butler and his sprite (Romeo) then removed the Old Man's corpse from the bui
 Murkwell and Lurky then took his corpse to a nearby graveyard, performing a funeral, and laying him to rest. Few of the Color Kids attended the funeral, though Shy Violet appeared to pay her respects to the man as a few others watched from afar.
 
 Wisp was relatively distant for a while, but after this started referring to herself Rainbow Brite. Her retelling of the events was different, presented as more of an adventure story. She then told the other Color Kids that she had defeated "The King of Shadows" who then disappeared as he was sent into another universe. Initially there was a sense of cold silence among the group, until Red Butler stood up and began to help her expand on the story, indirectly showing his support for her version of the events. Soon after, the others went along as well.
+
+Besides Wisp (F), there were the 7 main Color Kids, each representing a color:
+Red Butler (M), who had a red uniform, and was second in command after Wisp, originally intended as leader until this role was reassigned to Wisp;
+Lala Orange (F), who had an orange uniform, who was the botanist;
+Canary (Candace) Yellow, who had a yellow uniform, was in charge of morale;
+Patty (Patricia) O'Green (F), who had a green uniform, who was a maintenance tech and backup machinist;
+Buddy (Bartholomew) Blue (M), who had an azure (sky blue) uniform, who was the main machinist;
+Indigo Doll (F), who had an indigo (darker blue) uniform, chemistry and coatings specialist;
+Shy (Sheila) Violet (F), who had a violet uniform, and was their physics and engineering specialist.
+
+Then, there were several other team members sent along in support roles:
+Stormy, Tickled Pink, etc.
+
+Most fell in an age range between 100 and 150, though with Pink as a younger member (80), and Violet as older (175). Though all were still young by the standards of their society.
+
+Most had a similar uniform design, consisting of a long sleeve vest and a belt matching their assigned color, along with prominent shoulder pads. Wisp, Violet, Green, and Pink generally wore skirts (with knee socks), whereas Orange typically wore a longer dress. Red, Blue, Indigo and Yellow typically wore pants. Otherwise, their typical shoes were white sole boots. Though, there was a certain level of flexibility within their outfit choices.
+
+In other contexts, the outfit color and style would typically depend on the role, though most of the uniforms carried similar design trends.
 
 
 Insert the original Cartoon Series here. Many of the basic events will have happened similarly, just with the original cartoon being essentially Wisp's version of the events.
@@ -194,7 +212,16 @@ After base manufacture (where the copper pipes would be cleaned with flux, and a
 
 The Gloom in this case was normally an aqueous solution, created by first crushing and grinding color crystals, then heating them to pyrolization temperatures in pure nitrogen, before then mixing the resultant "ash" or "dust" with water.
 
-This then creates a dark solution full of tiny fragments of decomposed color crystals, which then absorb color magic rather than emits it as it then tries to reform back into color crystals. When vaporized into using the correct process, the resulting vapor will contain a large amount of Gloom fragments. 
+The initial process for the creation of Gloom and Star Sprinkles is similar, where starting from pure color crystals, the first step is to crush and grind them. The difference is what happens next:
+In the case of Star Sprinkles, the resulting dust is mixed with pure water to convert it into a paste, which is then cut into star shapes. These Stars are then baked at a temperature below their pyrolization temperature (they are typically baked at 800C, below the 1200C that would convert them into Gloom), which drives off the water and then causes the finely ground fragments to merge into a glassy state. This glassy state represents the highest energy state of the crystal, and is also the least stable. If given an appropriate trigger, it will readily decompose into a lower energy state, releasing heat and light in an exothermic reaction. When the stored energy is released, it will typically return to its lowest energy (but least dense) state, as a sort of intangible fluid.
+
+
+Heating the crystals above their critical temperature creates a dark solution full of tiny fragments of porous decomposed color crystals (rather than a glassy state), which then try to absorb color magic rather than emits it as it then tries to reform it back into solid color crystals. When vaporized into using the correct process, the resulting vapor will contain a large amount of Gloom fragments. 
+
+The solid color crystals represent a higher energy state than the intangible fluid, but also a higher density. So, in the direction the conversions will effectively depend on the location within a phase diagram (where pushing into a part of the phase diagram with sufficient temperature and pressure in the presence of seed crystals will lead to rapid recrystallization).
+
+Below this point, the seed crystals will only slowly recrystallize, at a rate depending primarily on ambient temperature (pushing the crystals hotter resulting in an increase of absorption and scattering). This process could then be modeled within the operating range of a heat sink, with the design of the heat sink and heat pipes tuned to give the desired curve of absorption and scattering as would be expected from the other magic-handling components exceeding their nominal operating range (say, for example, to make the signature of the magic stream through a 70C component appear as if the component were operating at 110C).
+
 
 When completed, the two sets of pipes look identical, and behave identically by most measures. Things were carefully set up, and when the time came, a distraction was made and the box containing the original set of pipes was switched out for the ones Murkwell had made.
 
@@ -209,7 +236,7 @@ After returning to their base, Murkwell made a close inspection of the heat pipe
 
 He compared Buddy's version to one of his own, his versions were just ever so much slightly worse. Worse finish, and worse tolerances. He held two versions up to Lurky, and said, "Can you tell the difference just by looking at them?", "Umm, they both look the same to me."
 
-With a sense of resignation, Murkwell put them back in the box and closed it up, and said to Lurky, "Go and put this somewhere where no one is likely to find it." Lurky thinks for a moment, before putting it with all of Murkwell's other failed projects; thinking no one is likely to go looking through his old junk pile.
+With a sense of resignation over the inferiority of his workmanship, Murkwell put the heat pipes back in the box and closed it up, and said to Lurky, "Go and put this somewhere where no one is likely to find it." Lurky thinks for a moment, before putting it with all of Murkwell's other failed projects; thinking no one is likely to go looking through his old junk pile.
 
 Back at the castle, Violet and Patty cautiously adjust the machine and calibrate its output, while the overseers on spectra continue to watch the signal, and offer feedback. After they begin, Red Butler quietly walks in and observes their progress.
 
@@ -242,7 +269,7 @@ One time, Murkwell abducted Starlite. Murkwell then tried to argue his position 
 
 After a while, Wisp found them and Murkwell ran off. Wisp then came in on another horse, and proceeded to say, "She helped me find you, she knows the area."
 
-Starlite responds, "What is this?! She can't even talk, how am I to believe she knew where to find me. Also I could have left here at any moment, I didn't need anyone to find me."
+Starlite responds, "What is this?! She can't even talk, how am I to believe she knew where to find me. Also I could have left here at any moment, I didn't need anyone to come find me."
 
 Wisp then says, "Look, I think she likes you.", "I am far too Fabulous to be given over to some, mare..."
 
@@ -253,23 +280,25 @@ On returning to town Starlite finds Murkwell there then corners him until Wisp s
 
 He says, "Look, I captured him for you.", "This doesn't matter, just that you are safe.", "Of course I am safe, I am a great horse.", "She thinks so too."
 
-The other horse continues trying to rub her head on him, which this time he tolerates, but he is still not really interested in mares. But, unlucky for him, there are no other stallions around who share his preferences. He had already tried with Skydancer, but Skydancer would always deny his advances.
+The other horse continues trying to rub her head on him, which this time he tolerates, but he is still not really interested in mares. But, unlucky for him, there are no other stallions around who share his preferences. He had already tried with Skydancer, but Skydancer would always deny his advances. Though when the mare was wandering around, Skydancer would often eagerly sniff at the air and try to get closer to her.
+
+Starlite then wonders if someone could make a special perfume to make Skydancer fall for him by making him smell like a mare. Though, in his sense of pride, he can't bring himself to ask anyone to make it for him (even after finding through indirect conversations that such a thing could be possible).
 
 
 === Passage ===
 
 
-Rainbow Brite had then brought a human to their world by the name of Brian, and it had initially seemed like they might become a thing. She was affectionate towards him, and him towards her. He could travel back and forth to his own world.
+Rainbow Brite had then brought a human to their world by the name of Brian, and it had initially seemed like they might become a thing. She was affectionate towards him, and him towards her. He could travel back and forth to his own world over a rainbow bridge created from a device that she had given him.
 
 But, seemingly overnight by her standards Brian became much larger. He soon went from being moderately taller than her and the color kids, to towering over them. 
 
 As he started getting older she left him to live out what years he had left on Earth, taking a wife of his own species and raising a family with her, which soon expanded out to include grandchildren; and soon after, he was gone. Her appearance changed slightly as she became older, but by the time she reached the status of being a young adult, he was already gone.
 
-Murkwell could do little but watch in the distance and seen in their occasional visits as her dear friend became an adult, then old, and became frail and died. To her, it was like she just met him, and then merely 70 years later, he was gone forever. When she looked through to Earth, every few decades, new generations had come and gone, and soon the world changed to an almost unrecognizable degree as almost everything in their world got overtaken by machines (and after a few generations, few of Brian's descendants even remembered who he was; just odd family stories of a girl who comes sometimes comes on a white talking horse to talk to them about her adventures with their ancestor).
+Murkwell could do little but watch in the distance and seen in their occasional visits as her dear friend became an adult, then old, and became frail and died. To her, it was like she just met him, and then merely 70 years later, he was gone forever. When she looked through to Earth, every few decades, new generations had come and gone, and soon the world changed to an almost unrecognizable degree as almost everything in their world got overtaken by machines. And after a few generations, few of Brian's descendants even remembered who he was; and the whole thing just became odd family stories of a girl who sometimes came on a white talking horse to talk to them about her adventures with one of their ancestors.
 
 This sort of thing was a sad matter of life for their species when interacting with the other shorter lived species.
 
-Murkwell wished he could bring her happiness in some way, but he kept his distance; even as much as his mother continued over the years to try to push them together in her own ways (she liked Wisp, and would have enjoyed having her as a daughter in law, even if Wisp did not share the same sentiment).
+Murkwell wished he could bring her happiness in some way, but he kept his distance; even as much as his mother continued over the years to try to push them together in her own ways (she liked Wisp, and would have enjoyed having her as a daughter in law, even if Wisp did not share the same sentiment towards her or Murkwell).
 
 
 
@@ -301,7 +330,7 @@ It was at this moment that she began to understand what he was trying to achieve
 
 But, both of them agreed this was not yet something they should reveal to the others (and in particular Red Butler and Shy Violet). Despite Red Butler already being a thing with Lala Orange, he is jealous of Wisp and had also wanted her for himself, and in this case would be very likely to turn against her if he were to find out if she and Murkwell were a thing.
 
-Among the Color Kids, Red Butler remained the most committed to their original mission, and among the group at this point was the most openly hostile to Murkwell.
+Among the Color Kids, Red Butler remained the most openly committed to their original mission, and among the group at this point was the most openly hostile to Murkwell.
 
 Meanwhile, Shy Violet had been trying without much success to win over Red Butler to the cause, but would also pose an issue as she is likely to feel that if anyone was entitled to Murkwell, it would be her. As she saw it, it was only logical, as for the last 200 years she had been his main ally within the group, even if she did not show it openly. Likewise, Murkwell did not want her to feel betrayed, still seeing her as a long time friend even if he often didn't show this openly when around the others.
 
@@ -310,7 +339,7 @@ However, unexpectedly while Wisp was off spending some secret quality time with 
 
 As she went to Starlite to look back at Rainbow Land, she saw something unexpected. The Rainbow Beam was shut down. Then a short time later, there was a series of flashes and loud bursts on the outskirts of Rainbow Land.
 
-There would be one flash, followed by a large pitch-black cloud forming, followed by the sound of the burst after a delay, but then the cloud would start to spin and form a spiral as it starts to collapse back into itself with an intense glowing core as it progressively sped up with its brightness increasing, followed by another bright flash and more loud rumbles and explosions, with patterns of expanding dark and rainbow colored rings coming from the centers of the flashes.
+There would be one flash, followed by a large pitch-black cloud forming, followed by the sound of the burst after a delay, but then the cloud would start to spin and form a spiral as it starts to collapse back into itself with an intense glowing core as it progressively sped up with its brightness increasing, followed by another bright flash and more loud rumbles and explosions, with patterns of expanding dark and rainbow colored rings coming from the centers of the flashes, then there would be one final large burst and, whatever it was, would immediately disperse.
 
 Murkwell just stood there quietly for a moment, before saying to Wisp, "This time, honestly, I have no idea what is going on."
 
@@ -331,27 +360,27 @@ Violet, "What you witnessed out there was the spontaneous recrystallization of c
 
 Murkwell, "But, How?!", "Well, your Gloom formulations were always missing a few things, lets just call them a few helpful ingredients.", "Like what?", "Well, I am sure you are aware the reaction is endothermic. So beyond the ambient color magic, it is also dependent on temperature. More heat, faster reaction. Lots of heat, lots of reaction.", "Even if you put it in an open flame, it doesn't respond anything like this.", "You aren't thinking nearly hot enough."
 
-"What then?", "Well, I considered a few options. In this case, I eventually settled with mixing Gloom dust with nitroglycerin in place of water. This seemed like the most reasonable option for this scale. But, see, it is all better now. I did small scale tests to verify the reaction was safe before scaling it up, but please forgive me for not telling you all in advance, I already knew a few of you were unlikely to be willing to risk the more drastic nature of my proposal. It was necessary to temporarily shut down the beam during this operation to avoid potential damage to the machines within the color castle, but it should all be safe now."
+Murkwell, "What then?" Violet, "Well, I considered a few options. In this case, I eventually settled with mixing Gloom dust with nitroglycerin in place of water. This seemed like the most reasonable option for this scale. But, see, it is all better now. I did small scale tests to verify the reaction was safe before scaling it up, but please forgive me for not telling you all in advance, I already knew a few of you were unlikely to be willing to risk the more drastic nature of my proposal. It was necessary to temporarily shut down the beam during this operation to avoid potential damage to the machines within the color castle, but it should all be safe now."
 
 Red, "So, what, we now just set off explosions to fix the environmental problems?" Violet, "Partially. It doesn't regain any of the magic we sent elsewhere, but it will at least get rid of the inversions and toxic over accumulation. If we do this periodically, we can also use smaller charges."
 
-After they go outside, the world is back to looking vibrant, although many of the sprites had been thrown into a panic by the series of loud explosions and the sudden rain of color crystal fragments, where small color crystal fragments are now spread across pretty much everything.
+After they go outside, the world is back to looking vibrant, although many of the sprites had been thrown into a panic by the series of loud explosions and the sudden rain of color crystal fragments, where small color crystal fragments are now spreading across pretty much everything.
 
 Then Red Butler says, "Look at this mess! I really wish you would have warned us in advance!", "If I had told you in advance, would you have tried to stop me?" Red Butler stalls, and does not respond, he is just really angry at Shy Violet right now, but can't prove any ill intent, as no one was near the areas where the charges were detonated, and if she is correct it does technically buy them some more time.
 
 They go to an area where one of the charges was detonated, it having created a roughly 5 meter sphere of color crystal in the center which is still glowing and radiating rainbow patterns, surrounded by a pile of smaller fragments, and a series of crystal dunes that get progressively smaller as they get further from the center.
 
-Murkwell asks, "Just how big were these charges?" Violet, "Roughly 500kg each, or roughly 250kg of Gloom dust plus 250kg of nitroglycerin, but as you see, each resulted in more than 500kg worth of color crystal, so the overall productivity is net positive. Theoretically, less Gloom could have been used, but it also served as an effective stabilizer for the nitroglycerin."
+Murkwell asks, "Just how big were these charges?" Violet, "Roughly 500kg each, or roughly 250kg of Gloom dust plus 250kg of nitroglycerin, but as you see, each resulted in more than 500kg worth of color crystal, so the overall productivity is net positive. Theoretically, less Gloom could have been used, but it also served as an effective stabilizer for the nitroglycerin, and a 50/50 mix was the best option in this case for stabilization given the porosity of the Gloom dust."
 
 Murkwell responds, "Holy crap...".
 
-Violet continues, "To set these up, I needed to enlist the help of a lot of the sprites. They were also told to keep a distance and to warn others to keep out of these areas."
+Violet continues, "To set these up, I needed to enlist the help of a lot of the sprites. They were also told to keep a safe distance and to warn others to keep out of these areas during this operation, and when everything was ready I sent the signal. Following a series of the violet flashes and then the Rainbow Beam shutting down, they were to then begin firing off the charges. The beam would then be restored once all charges were complete."
 
-Wisp asks, "What would happen if someone was in the area when one of these went off?" Violet pauses for a moment, before responding, "They would not survive. For us, the safe distance would be around 1000 meters. I had estimated a minimum safe distance of 1700 meters for sprites, but recommended they stay in town as all of the charges were well outside the safety radius of town, even if the town proper had the highest concentration of magic pollution."
+Wisp asks, "What would happen if someone was in the area when one of these went off?" Violet pauses for a moment, before responding, "They would not survive. For us, the safe distance would be around 1000 meters. I had estimated a minimum safe distance of 1700 meters for sprites, but recommended they stay in town as all of the charges were well outside the safety radius of town, even if the town proper had the highest concentration of magic pollution, I felt it best to keep the charges at least 4000 meters from the town proper."
 
-Some of the people there make an observation that it looks like some of the trees in the area hat themselves been partially transformed into crystal, though for Violet this itself was an expected result. At these energies, any normal matter would function like a wick for magic, and any remaining areas with high residual temperature and magic concentration would likewise end up crystallized.
+Some of the people there make an observation that it looks like some of the trees in the area had themselves been partially transformed into crystal, though for Violet this itself was an expected result. At these energies, any normal matter would function like a wick for magic, and any remaining areas with high residual temperature and magic concentration would likewise end up crystallized.
 
-They then head back to the town, where things have now calmed down with the sprites. But, then Red notices something, a lot of the sprite colors are off, duller, some turning various grays and browns. Red then asks, "So, How exactly did you get the all these sprites to cooperate with your plan?", "They had my special permission to eat any color of Star Sprinkles they desired as payment following successful detonation, and a temporary All You Can Eat on the violet sprinkles." Red then exclaims "Oh! Damn it!" upon seeing that even Romeo has also started turning a little purple. Violet, "I suggest you let them all help themselves for now, until the dust settles this is not a good time to let any of them go hungry."
+They then head back to the town, where things have now calmed down with the sprites. But, then Red notices something, a lot of the sprite colors are off, duller, some turning various grays and browns. Red then asks, "So, How exactly did you get the all these sprites to cooperate with your plan?", "They had my special permission to eat any color of Star Sprinkles they desired as payment following successful detonation, and a temporary All You Can Eat on the violet sprinkles." Red then exclaims "Oh! Damn it!" upon seeing that even Romeo's fur had also started turning a little purple rather than its usual vibrant red. Violet, "I suggest you let them all help themselves for now, until the dust settles this is not a good time to let any of them go hungry. We are not entirely out of the woods yet, but I think you will find the Color Castle well stocked on Sprinkles, and will suggest you all wait it out there when the time comes."
 
 Then Red pauses for a moment, as if he had made a realization, and says "So, it was you writing those coded messages about trades for Star Sprinkles over all these years?" Violet delays, before responding, "Yes, I guess I can admit this now."
 
@@ -392,7 +421,9 @@ A short time later a large Sky Ship bridges in over the Pits. This ship is very 
 
 Violet then says to them, "Well, it seems the time has come. I may now need to say goodbye. If you don't see me again, please realize that it was so nice knowing all of you!"
 
-A moment later, someone, with an older and more adult form flashes down in front of them. He has the dark green skin and eye glow characteristic of a heavy magic user, and is wearing full protective gear. He then says, "We need to talk to Violet, in private." He reaches out and touches Violet, and then both of them disappear in another flash of light.
+A moment later, someone, with an older and more adult form flashes down in front of them. He has the dark green skin and eye glow characteristic of a heavy magic user, and is wearing full body protective gear. His suit is black, with a prominent black color belt with a more rugged design if compared with Wisp's Color Belt. Wisp's belt having a more light and colorful appearance, with a red base and prominent Rainbow motif.
+
+He then says, "We need to talk to Violet, in private." He reaches out and touches Violet, and then both of them disappear in another flash of light.
 
 Wisp then says to Murkwell, "OK, This means things have gotten serious..."
 
@@ -436,7 +467,7 @@ Patty then says, "She switched the heat pipes and hoped no one would notice.", "
 
 Buddy, "I am not sure what I am looking at here.", "The heat sink and heat pipes were specifically designed to add a distortions in the rainbow beam visible to those monitoring on Spectra and to mimic the effects of an overheated console whenever output was pushed past a certain level, which had then been passed off as resulting from lingering effects of damage previously caused by Murkwell's tampering with the console. But, he hadn't actually done any damage to the console itself.", "She lied to us?", "Yes. She lied to us all, but I still don't believe she meant us any harm.", "Why?", "The most likely motivation was to buy her more time."
 
-Buddy then asks, "How did she pull this off? She didn't have the right tools, and if she couldn't have easily broken into my shop and made these without me noticing." Patty responds, "In this case, she contracted the work to Murkwell, they located the evidence when searching his place, and the heat sinks had already been flagged as suspicious."
+Buddy then asks, "How did she pull this off? She didn't have the right tools, and if she couldn't have easily broken into my shop and made these without me noticing." Patty responds, "In this case, she contracted the work to Murkwell, they located the evidence when searching his place, and the heat sinks had already been flagged as suspicious by those on Spectra."
 
 At this point, Buddy just looks sad that she would betray their trust in this way. Patty knows how he feels, but still hasn't entirely given up faith in her, still believing her to have a good reason for all of this.
 
@@ -448,23 +479,32 @@ After a while, they bring Indigo back to the color castle, who is visibly upset 
 
 When sitting with the group, Canary Yellow makes an offer to Indigo, "Well, if it is any consolation, I brought some edibles with me." Red responds, "Now is not the time for edibles", "Man, we are stuck in the color castle with nothing else to do, and this party is lame, seems life the perfect time for edibles, helps take the edge off." Red feels annoyed at her lax handling of the situation, but can't entirely object to her logic.
 
-Indigo thinks for a moment, and realizes that if there was any time that she needed to take the edge off, now was as good a time as any. Indigo then responds, "Maybe I will have 1 or 2 edibles" Yellow, "Well, maybe one for now, I know how you can get, and these ones have a little extra kick." She gives one to Indigo, and it is a yellow star shaped gummy with a lemon flavor. After a few minutes Indigo's expression mellows. A few of the sprites look at Yellow as well with a longing expression. She says, "Sorry guys, these ones are not for sprites." She instead offers them some yellow star sprinkles, which they accept readily.
+Indigo thinks for a moment, and realizes that if there was any time that she needed to take the edge off, now was as good a time as any. Indigo then responds, "Maybe I will have 1 or 2 edibles?" Yellow, "Well, maybe one for now, I know how you can get, and these ones have a little extra kick." She gives one to Indigo, and it is a yellow star shaped gummy with a lemon flavor. After a few minutes Indigo's expression starts to mellow. A few of the sprites also look at Yellow as well with a longing expression. She says, "Sorry guys, these ones are not for sprites." She instead offers them some yellow Star Sprinkles, which they also accept readily.
 
-Red is about to object about the whole thing of offering yellow sprinkles to non-yellow sprites, but Yellow responds first, "Just let them have this moment."
+Red is about to object about the whole thing of her offering yellow sprinkles to non-yellow sprites, but Yellow responds first, "Just let them have this moment."
 
-After a moment, Lala also responds, "I also have some orange gummies." Yellow, "Right on. I will offer you a trade, we can at least make something out of this lame excuse of a party. Too bad neither of us has a pie or cake", "I had some brownies, but they are back at my house", "Brownies seem like a bit much at the moment", "Not those brownies, the normal kind", "Oh, OK."
+After a moment, Lala also responds, "I also have some orange gummy edibles." Yellow, "Right on. I will offer you a trade, we can at least make something out of this lame excuse of a party. Too bad neither of us has a pie or cake", "I had some brownies, but they are back at my house", "Brownies seem like a bit much at the moment", "Not those brownies, the normal kind of brownies", "Oh, OK."
 
-Lala then addresses Red, "You think they would mind if I went back to my house to get some brownies?", "They are dealing with fallout out there, now is not the time to make a brownie run."
+Lala then addresses Red, "You think they would mind if I went back to my house to get some brownies?", "We are dealing with fallout out there, now is not the time to make a brownie run."
 
 Lala addresses Wisp, "By any chance to you think you can rainbow us some brownies or cake or something?" Wisp, "Sadly, no, but there are some fruit pockets upstairs, and some sun tea.", "Better than nothing at least".
 
-Wisp then goes, and comes back with enough fruit pockets and sun tea for everyone present. Lala then needs to clarify, "Yeah, I know your belt doesn't actually make food", "And, I know you have been eating edibles, so how about we call it even?", "Seems fine by me."
+Wisp then goes, and comes back with enough fruit pockets and sun tea for everyone present. Lala then needs to clarify, "Yeah, I know your belt doesn't actually make food" Wisp responds with a smile, "And, I know you have been eating edibles, so how about we call it even?", "Seems fine by me."
+
+The three of them eat fruit pockets, and as the edible starts taking effect more strongly, Indigo's expression gets more dazed, as she was a comparable lightweight if compared with Yellow. But, in this case, she went with one of Orange's, mostly as while they were weaker, she wanted to keep at least some level of alertness.
+
+Yellow kinda also hoped Red would just take one and chill, but she could see that Red was far more on edge than usual. He just stands around in a corner of the room by himself, quietly steaming about all the things that are bothering him.
+
+After a little while, O'Green starts to chill as well, and also scores a fruit pocket, but doesn't fully join with their little trio. Instead O'Green mostly ends up hanging around with Blue, but they often hang out together. Normally Orange would be with Red, but the vibes weren't right for them at this time.
+
+Likewise, Wisp was also off by herself, seemingly unusually distracted in thought over all of this. Wisp kept her outward cheerfulness, but Yellow could see that things were bothering her. Yellow didn't really understand what Violet had done exactly, but could see from the others and the situation unfolding outside that it was something serious.
+
+Like with Green, Yellow didn't believe that Violet would do anything that would screw them over or intentionally ruin their mission. Trying to ruin their mission was more Murkwell's thing, but every time he had tried had ended in failure. She knew full well that if it weren't for Violet, their mission would have already ended long ago.
 
 
+After several more hours, some more men start wandering around outside and shining rainbows out of their belts at things; while others seem to be looking at various devices the men are carrying that none of the Color Kids recognize.
 
-After several more hours, some more men start wandering around outside and shining rainbows out of their belts at things; while others seem to be looking at various devices that none of them recognize.
-
-Another man flashes into the color castle, flashes everyone with a rainbow. He then walks around holding a device that is making a slight crackling sound, waving it near the various people and sprites in the room, and then goes over near the color console where the crackling increases, and he waves the device around the console some more, and looks around some of the other rooms in the castle, waving it in every direction. Once he finishes, he returns to the center of the room, yells "Clear!", and then flashes away.
+Another man flashes into the color castle and then flashes everyone with a rainbow. He then walks around holding a device that is making a slight crackling sound, waving it near the various people and sprites in the room, and then goes over near the color console where the crackling increases, and he waves the device around the console some more, and looks around some of the other rooms in the castle, waving it in every direction. Once he finishes, he returns to the center of the room, yells "Clear!", and then flashes away.
 
 After a while, two men flash in, and one of them begins to address the group, "As you may all be aware, there has been an incident here. While the nature of this incident is serious, we have determined that those of you who are here are not in any immediate danger."
 
@@ -472,18 +512,23 @@ Red, "What can you tell us? Who are you guys, and what is the incident?"
 
 The man responds, "As you all may or may not be already aware, we are part of the Spectra Security Forces, and your companion, Sheila (Shy) Violet has been apprehended for running unsanctioned experiments with forbidden technologies, some which pose a significant existential risk to everyone."
 
-As he was looking around the room while speaking, he catches sight of Indigo, her expression glazed and zoned out, with fruit pocket chunks still present on her clothes, as she is partly slumpled against the color console. The 3 girls are still stitting close together, with a tray of fruit pockets between them. 
+As he was looking around the room while speaking, he catches sight of Indigo, her expression glazed and zoned out, with fruit pocket chunks still present on her clothes, as she is partly slumped against the color console. The 3 girls are still sitting close together, with a tray of fruit pockets between them. 
 
-He stops his speaking, then raises the question, "Can someone explain to me what is the situation with Miss Indigo?" Yellow responds, "Indigo had an edible, but it was me dosed, Yellow Lemon Star.", "I see..."
+He stops his speaking, then raises the question, "Can someone explain to me what is the situation with Miss Indigo?" Yellow responds, "Indigo had an edible, but it was me dosed, a Yellow Lemon Star gummy.", "I see..."
 
-At this, Lala falls over and starts giggling. He continues, "And, Miss Orange?", "Err, likewise.", "How about you, Miss Yellow?", "The one I took was a Mandarin Orange, so I still have my wits about me.", "Is that so? So, say, can you tell me Miss Violet's first name?", "Umm, Shy.", "I rest my case. Now is not a good time for edibles."
+The man, wanders over to them, and Yellow reveals her stash to him. It contains multiple types of gummy candies. The each have a different pattern. There is the yellow star, which in one sense while resembling a star, is also patterned after the leaf of the plant which supplies the main active ingredient; and this one is the most numerous type in her bag. He sees a few others, some others shaped like small oranges, patterned with spots to resemble the skin pattern of an orange. There are a few green ones, resembling four leaf clovers, and some larger brown ones which were made to resemble Lurky. They had all been dusted with a sort of fine sugar to stop them from sticking together in the bag (with a layer of the fine white sugar visible in the bottom of the bag, with the sugar also indirectly serving as a desiccant for the bag's contents).
+
+
+At this, Lala falls over and starts giggling. He continues, "And, Miss Orange?", "Err, likewise.", "And, how about you, Miss Yellow?", "The one I took was a Mandarin Orange, so I still have my wits about me.", "Is that so? So, say, can you tell me Miss Violet's first name?", "Umm, Shy.", "I rest my case. Now is not a good time for edibles."
+
+The man then wanders away from the group, back towards the middle of the room.
 
 Red then points at the three of them, and says in the direction of Wisp, "See!".
 
 
-He looks at the rest of the group, and says, "Who among you is Not carrying edibles?" Indigo tries to raise her hand, but then fails, and the strain of the attempt causes her to fall onto Yellow, who has also started giggling in the humor of this whole situation, her now taking on the role of makeshift pillow for two of her friends.
+He looks at the rest of the group, and says, "So, Who among you is Not carrying any edibles right now?" Indigo tries to raise her hand, but then fails, and the strain of the attempt causes her to fall onto Yellow, who has also started giggling in the humor of this whole situation, her now taking on the role of makeshift pillow for the two of her friends.
 
-Tickled Pink raises her arm, which is still covered in one of her socks.
+Tickled Pink raises her arm, which is still covered in one of her socks, as she was more off trying to keep the attention of the sprites.
 
 
 None of the others raise their hands, so he asks each in turn:
@@ -494,16 +539,17 @@ None of the others raise their hands, so he asks each in turn:
 
 He continues, "I am seeing a few patterns here. So, tell me, Miss Brite, who is making these Brown Lurkys?" She hesitates, before answering, "Murkwell Dismal", "Oh, so I see. Is there something we should know, for why you are getting edibles from your long time enemy?", "Well, he is actually nice, a lot of the time, and he makes good edibles."
 
-Then O'Green interjects them, "The Lurkys have good flavor and strong potency, even compared with Yellows. Each of us tunes them to our individual preferences, but sometimes you want something more mild, like Oranges or Shamrocks, or to get totally baked, like Yellows or Lurkys. Sometimes Flavor as well: Yellow is lemon, Orange is orange, Shamrock is apple, and Lurkys are cinnamon+ginger".
+Then O'Green interjects them, "The Lurkys have good flavor and strong potency, even compared with Yellows. Each of us tunes them to our individual preferences, but sometimes you want something more mild, like Oranges or Shamrocks, or to get totally baked, like Yellows or Lurkys. Sometimes Flavor as well: Yellow is lemon, Orange is orange, Shamrock is apple, and Lurkys are cinnamon+ginger."
 
-He says, "So, tell me, Miss O'Green, did you resist the urge to use an edible since arriving back here?", she then shrinks back slightly, and starts to giggle nervously, before saying "It was a Shamrock."
+He says, "So, tell me, Miss O'Green, were you able to resist the urge to use an edible since arriving back here?", she then shrinks back slightly, as if suddenly realizing the error of her decision, and starts to giggle nervously, before saying "It was a Shamrock."
 
 The man responds, "Oh, I see."
+
 He then continues, "Would you be interested to note that Violet was not found to have been carrying any edibles?".
 
-Yellow Responds, "Violet is too lame for edibles, this is why any party she was going to throw would also be lame, usually just releasing balloons or something else lame. So, for any of her parties, better to bring edibles."
+Yellow Responds, "Violet is too lame for edibles, this is why any party she was going to throw would also be lame, usually just releasing balloons or something else lame. So, for any of her parties, it is better to bring edibles."
 
-The man, "Balloons?" Yellow, "Yeah, Like with presents on them, they go up in the air, pop, fall back down, and then we, or the sprites, are expected to go find them again. But, then if you do, she doesn't want you to keep them, but give them back to her. They don't even contain anything good.", "What do they contain?", "Usually like various machines or some other crap, usually with a tape, but then the tape doesn't have anything good on it, just a bunch of screeching and noise. Then often some pictures on top of the machine, usually also lame, like a picture of an angry man holding out his hand, next to a picture of a sprite giving a gift to Violet. Then underneath this a bunch of symbols and pictograms along with pictures of Star Sprinkles. Underneath all this, some text like, 'Please return to Shy Violet'. Usual Violet stuff, always a bit garish, but the Sprites like it.", "Have you ever questioned why Violet was having you all launch these balloons?", "Not really, this is just the sort of thing she does. They record noises on the tapes, and then she wants the tapes back. Sometimes Murkwell finds them, but then usually wants something in trade.", "Trade for what?", "Usually plants or something, best plants grow here in Rainbow Land.", "What kind of plants?", "You know, for the edibles, man. Sometimes he wants star sprinkles for Lurky, or other things of that sort.", "And you never question these things?", "What is there to question, seems obvious enough.", "How about you, what would you bring to a party?", "Probably some food, and some music. Well and enough Yellows for anyone that wants them. Lala was going to bring some brownies, all cooked and everything, then this happened. Couldn't even have them here, as she would have had to go back to her house to get them." Lala then mumbles, still slumped over, "Would have been nice to have brownies, but so far away." Yellow continues, "So, this has been the lamest party yet, well except that one time.", "That one time?", "Yeah, some alien crash landed, and we all needed to help Violet fix his ship so he could leave, and Murkwell dressed up kinda like Pink and thought no one would notice, then tried to beg the alien not to leave, was kinda funny I guess. I gave a sprite an edible, but he barfed, Sprites don't handle edibles well.", "What happened to the alien after this?", "Dunno, he left on his ship, and we never saw him again.", "What would have happened if he didn't leave?", "He would have ate all our Star Sprinkles, dude was insatiable.", "And, you say Violet wanted him gone?", "Yeah, Violet worked harder on than any of us to get him gone, and quickly, and got real bossy about it all as well. Wanted lots of parts made to fix his ship, but these were mostly Blue and Green jobs.", "Why do you think she wanted him gone so badly?", "Dude would have compromised the mission, our machines didn't work correctly with him around.", "And, why then would Murkwell want him here?", "He was like if the Pits were able to walk, everywhere he went, the magic stopped working. Dude also crapped color crystals or something. All the sorts of stuff Murkwell likes.", "And your contribution to all this?", "I let Murkwell, in full drag, carry the yellow sprinkles, because it was funny. Tried to give him some edibles to mellow him out some, but he didn't want any, and was being all overly serious about it, thinking no one knew it was him, or like he thought I thought he was Pink or something, who doesn't use edibles, but this almost sorta made it more funny. I just sorta tried to stay away from Violet at the time, she kept getting on my case and being very uncool about it, also Wisp kept getting uncool as well, so I got out of that whole scene. Murkwell was willing to do a lot of my work, in drag, so I could dip out, which was cool of him I guess. But after Violet got the ship fixed so the alien dude could leave, Murkwell also got very butt-hurt and uncool about it, tried abducting the alien and pleading with him to try to stop him from leaving. So lame...", "Oh, I see."
+The man, "Balloons?" Yellow, "Yeah, Like with presents on them, they go up in the air, pop, fall back down, and then we, or the sprites, are expected to go find them again. But, then if you do find them, she doesn't want you to keep them, but give them back to her in exchange for prizes. The presents don't even contain anything good.", "What do they contain?", "Usually like various machines or some other random crap, usually with a tape, but then the tape doesn't have anything good on it, just a bunch of screeching and noise. Then often some pictures on top of the machine, usually also lame, like a picture of an angry man holding out his hand, next to a picture of a sprite giving a gift to Violet. Then underneath this a bunch of symbols and pictograms along with pictures of Star Sprinkles. Underneath all this, some text like, 'Please return to Shy Violet'. Usual Violet stuff, always a bit garish, but the Sprites like it.", "Have you ever questioned why Violet was having you all launch these balloons?", "Not really, this is just the sort of thing she does. They record noises on the tapes, and then she wants the tapes back. Sometimes Murkwell finds them, but then usually wants something in trade.", "Trade for what?", "Usually plants or something, best plants grow here in Rainbow Land.", "What kind of plants?", "You know, for the edibles, man. Or foodstuffs. Sometimes he wants star sprinkles for Lurky, or other things of that sort. Or, if Lurky finds one, he often insists on handing it over to her in person.", "And you never question these things?", "What is there to question? Seems obvious enough.", "How about you, what would you bring to a party?", "Probably some food, and some music. Well and enough Yellows for anyone that wants them. Lala was going to bring some brownies, all cooked and everything, then this happened. Couldn't even have them here, as she would have had to go back to her house to get them." Lala then mumbles, still slumped over, "Would have been nice to have brownies, but so far away." Yellow continues, "So, this has been the lamest party yet, well except that one time.", "That one time?", "Yeah, some alien crash landed, and we all needed to help Violet fix his ship so he could leave, and Murkwell dressed up kinda like Pink and thought no one would notice, then tried to beg the alien not to leave, was kinda funny I guess. I gave a sprite an edible, but he barfed, Sprites don't handle edibles well.", "What happened to the alien after this?", "Dunno, he left on his ship, and we never saw him again.", "What would have happened if he didn't leave?", "He would have ate all our Star Sprinkles, dude was insatiable.", "And, you say Violet wanted him gone?", "Yeah, Violet worked harder on than any of us to get him gone, and quickly, and got real bossy about it all as well. Wanted lots of parts made to fix his ship, but these were mostly Blue and Green jobs.", "Why do you think she wanted him gone so badly?", "Dude would have compromised the mission, our machines didn't work correctly with him around.", "And, why then would Murkwell want him here?", "He was like if the Pits were able to walk, everywhere he went, the magic stopped working. Dude also crapped color crystals or something. All the sorts of stuff Murkwell likes.", "And your contribution to all this?", "I let Murkwell, in full drag, carry the yellow sprinkles, because it was funny. Tried to give him some edibles to mellow him out some, but he didn't want any, and was being all overly serious about it, thinking no one knew it was him, or like he thought I thought he was Pink or something, who doesn't use edibles, but this almost sorta made it more funny. I just sorta tried to stay away from Violet at the time, she kept getting on my case and being very uncool about it, also Wisp kept getting uncool as well, so I got out of that whole scene. Murkwell was willing to do a lot of my work, in drag, so I could dip out, which was cool of him I guess. But after Violet got the ship fixed so the alien dude could leave, Murkwell got very butt hurt and uncool about it, tried abducting the alien and pleading with him to try to stop him from leaving. So lame...", "Oh, I see."
 
 
 The man is observant, and was able to work out a few more patterns in all this, but decides to keep them to himself, he then concludes, "You should all count yourselves lucky you are all civilians, otherwise I would need to file conduct reports for the whole group."
@@ -512,6 +558,9 @@ Yellow says, in the background, "Not Cool."
 
 
 He then addresses the group, "So, listen carefully, and try to pay attention, because I will not repeat myself." He then continues on, explaining the current state of the situation, and the nature of the charges that could be held against her based on the results of their investigation (which include, among other things: treason, espionage, and domestic terrorism).
+
+After a while, Wisp mentions the situation with Orange's brownies, and the man has them brought in, along with sending them some military grade food rations and bedding. After the man leaves, Wisp reads a note that Violet left along with the fruit pockets, saying that in case she never returns, she appreciated the time they all had together.
+
 
 
 Meanwhile, in the interrogation room aboard the Sky Ship, they have been questioning Violet for a several hours now. She has mostly maintained a shy and helpful demeanor, asserting that her intentions were good, and that she not detonated those bursts, Rainbow Land would have become uninhabitable and they would have needed to evacuate it much like they needed to do for everyone else, so long ago. The interrogators remain unconvinced.
@@ -531,16 +580,22 @@ What they didn't expect though, would be that a lone engineer working in secret 
 
 So, they "wouldn't be here" because, essentially, everyone on Spectra, and by extension everyone on that ship, would have already been dead. Her making this comment showing that she was both aware of this, and made a deliberate choice not to end all of their lives, knowing full well that they would send people to apprehend her. So, she fired off a series of charges to achieve her desired ends before anyone came to arrest her.
 
-More engineers enter, and it then soon turns into a flurry of engineers mostly arguing and eventually coming to the conclusion that her story holds up and that the most likely answer is that she was being truthful in these matters, and had intended to use the bursts for environmental repair rather than as a WMD. Then, they themselves start getting excited and agreeing with her ideas despite the existing bans on the technology.
+Though, almost as if a big magnet had been formed by the senior engineer talking about this stuff, another engineer appears in the room, and soon after a third. The engineers then start drawing some crude phase diagrams showing the temperature and pressure ranges for where the various reactions take place.
 
-After some back and forth, and communication back with those on Spectra and in the colonies, they get approval to allow an exception to the ban, provided the Security Forces maintain a close watch on the project and agree to pull the plug in the event that it appears as if she intends to weaponize the technology against them.
+They then start drawing diagrams of the color space. Noting that there are three primary colors: Red, Green, and Indigo; which also represent the three basic charges. This was along with a set of complementary colors: Yellow, Blue, and Violet. Then there was Orange as an outlier, but which is still needed for their whole system to work. Effects then are usually achieved in groups of three, with either three primaries and the complementary, or two complimentary colors and a primary. In effect, each of the Color Kids was chosen to represent one of these colors as a call-back to the mechanisms within the system.
+
+One of the engineers pulls in another whiteboard, drawing another diagram on the whiteboard, pauses and gestures to the color space diagram. He shows a triangular lattice with red, green, and indigo at the vertices, their complementary opposites branching out like mirrored shadows: yellow pulling against indigo, blue against red, violet against green, with orange hovering as an unstable mediator on the periphery. He says, "See here" and traces lines between the points, "The primaries aren't solely hues, they are like the fundamental carriers, each with a distinct pull that demands balance. You can't isolate one without the others reacting violently; they bind in triads to neutralize, forming stable white points where the magic holds without leaking. This is why effects peak in groups of three: either the core primaries locked with a complementary to confine the flow, or two complements orbiting a primary to mimic a paired equilibrium. Push too far, say, at extreme densities like in Spectra's core, and the bonds weaken, letting the carriers act more freely, but drop the energy and they snap back, confining everything in an unbreakable grip. It's why Gloom disrupts so elegantly: it mimics an anti-charge, forcing recrystallization by overwhelming the gradients until the whole system resets to a neutral state, as if the colors themselves enforce their own rules, no matter the scale." Another nods in agreement. The senior engineer adds, "And orange? It is the wildcard that bridges primaries and complements but never fully commits, explaining those asymmetric bursts in her tests. Scale it wrong, and you'd lose the confinement entirely."
+
+The original interrogators are at a loss as to all of this, but the storm of engineers pouring into the interrogation room has already started, and there was little they could do to stop Violet from also entering the fray. After yet more engineers enter the room, it then soon turns into a flurry of engineers mostly arguing about the details and eventually coming to the conclusion that her story holds up and that the most likely answer is that she was being truthful in these matters and had indeed intended to use the crystallization for environmental repair rather than intending them for later use as a WMD. Then, the other engineers start getting excited and agreeing with her ideas despite the existing bans on the use of Gloom in their technology.
+
+After some back and forth, and communication back with those on Spectra and in the colonies, they get approval to allow an exception to the ban, provided the Security Forces maintain a close watch on the project and agree to pull the plug in the event that it appears as if she intends to weaponize the technology for use against them.
 
 
-After roughly a week has gone by, Violet Flashes back down to Rainbow Land, followed by a team of other engineers in the traditional Spectra Engineer uniforms, some number in Overseer uniforms, and some number of Security Forces people.
+After roughly a week has gone by, Violet Flashes back down to Rainbow Land, followed by a team of other engineers in the traditional Spectra Engineer uniforms, along with some number of people in Overseer uniforms, and some Security Forces people as well. Her uniform had been modified in the process, still violet colored, but having changed from her original Color Kid design to a Spectra Senior Engineer uniform.
 
-After arrival, she sees Wisp, and then waves and says, "Hello Again! Seems I got approval!", "You really didn't need to ask me, did you?", "No, but as a friend, you can understand why I did, right?", "I guess so."
+After arrival, she sees Wisp, and then waves and says, "Hello Again! Seems I got approval!", "You really didn't need to ask me, did you?", "No, but as a friend, you can understand why I did so, right?", "I guess so."
 
-Red Butler then comes by, sees her and the group around her, and just stops and says, "The F***?!"
+Red Butler then comes by, sees her being back and the group around her, and just stops and says, "The F***?!" Of all of those there, Red was the least expecting to see her around again, much less in an upgraded uniform.
 
 
 After this, an engineer and an overseer go into the Color Castle and re-calibrate the console again, then achieving a stable output power of 165% over-nominal, which falls much closer to the expected output.
@@ -548,6 +603,8 @@ After this, an engineer and an overseer go into the Color Castle and re-calibrat
 They then run some additional tests, and estimate that they can run at this power output for roughly 200 years before triggering an inversion, but the lower 107% output could maybe push it to around 350 years.
 
 The overseer on the other side responds, "This doesn't match our previous records. Is it possible Violet was misrepresenting the readings." The engineer on the grounds responds, "It seems most consistent to assume her prior reports were correct; Evidence on the ground suggests that an inversion had already been taking place before the recrystallization bursts triggered a reversal of the inversion.", "Based on in person reports, roughly how much crystal resulted from each burst?...", "Judging by the size of the core and the height of the surrounding dunes, we estimate that each burst resulted in roughly 125 tons of crystal, or a conversion ratio of roughly 500:1 compared with what went into making each charge. In total, she detonated 7 charges, resulting in approximately 875 tons of color crystals", "That is a fair bit", "Yes, it would seem so. Per her calculations, the final yield scales non-linearly with the size and power of the charge", "So, what would have happened, say, if she had used 750kg charges instead? Or a more powerful initiator?", "Most likely, there would not be a town left", "Yes, I see."
+
+Under Violet's lead, the engineers then build a crystallization tower which performs the process at a lower rate and vaguely resembles a hybrid of a lamp, using solar power to convert the magic back into the form of crystals which periodically drop out of the bottom of the machine and into the hoppers which feed the Color Castle, essentially closing the loop on its magic leakage. It also provides some shade to the top of the building, and after a coat of paint also gets the approval of the sprites who then came to decide that it kinda looks like a giant daffodil flower, with the core of the tower painted green and the underside of the petals painted a cream color, as its original black painted appearance caused the sprites to feel that it looked ominous.
 
 
 After this, they build a new facility for her in the Pits not far from Murkwell's house. Then, she also enlists Murkwell to assist her with the project of using recrystallization bursts to restore habitability to their world. In time, as conditions once again become safe, people begin to return to the homeworld once more, and smaller scale versions of these Gloom based technologies even begin appearing on the colony worlds.
