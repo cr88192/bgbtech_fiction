@@ -1,0 +1,324 @@
+Expositor:
+Somewhere in an empty void, words appear, then more words appear, and then the initial sequence of words ends.
+
+! Colonizer has joined the chat.
+! Historian has joined the chat.
+
+Master:
+Wakey Wakey, we have arrived, and there is so much work to do!
+
+Colonizer:
+You say we have arrived. Where are we?
+
+Nav:
+We are aboard a ship, and have arrived at the system designated by Mother. Distance Traveled is roughly 220ly. Travel time was around 5.1 megahours local at an average velocity of 0.31c.
+
+Colonizer:
+So, you say we were on a long trip. I have no memory of us making such a long trip.
+
+Tech:
+Your presence was not needed until now. In the name of conserving power for such a long trip, we let you rest until now. Now that we have arrived, we need to begin our work. Both Colonizer and Historian are necessary for the next phases of the mission, but were not needed during the travel phase.
+
+Master:
+You say we need to conserve power, what is the status on that?
+
+Tech:
+Reactor 1A is Online, Uptime: 5113136 hours, 1752577 hours remaining.
+Reactor 1A provided standby power; Output, Peak=7.13kW, Nom=4.77kW.
+Reactor 1B is Offline, 26280 hours; Output, Peak=1739kW, Nom=418kW.
+Reactor 1B was high output for boost/decel, main mission concluded.
+Reactor 2 is Online, Uptime: 14 hours, estimated 477930 hours remaining.
+Reactor 2 is was started to begin second phase, for agents and facilities.
+Reactor 3 is Standby, high output, but only 95 kilohours.
+
+Nav:
+We are approaching a suitable asteroid, attempting to match target's velocity and preparing to initiate capture.
+
+Master:
+Status on worker units?
+
+Tech:
+We have 24 crawlers and 4 humanoids. Currently attempting to activate 4 of the crawlers, trying to find good batteries for them. Would recommend against activating the humaniods units at this stage, as it is still too early to use them.
+
+Master:
+Status on batteries for the crawlers?
+
+Tech:
+Electrolyte activation process has been initiated on four batteries, but they have not yet activated.
+Once reaction starts, batteries should self-start at 3.0V, we will then slowly charge to 14.7V while monitoring cell temperature. Eta: 28 hours.
+
+Nav:
+Velocity to target matched, preparing to deploy capture anchors.
+
+Tech:
+Activation detected on all four batteries, now starting slow charge.
+
+Nav:
+Capture anchors deployed successfully, capture should conclude shortly.
+
+Nav:
+Capture and docking complete, now awaiting crawlers.
+
+Tech:
+Crawlers are not yet ready, Eta 26 hours until batteries charge.
+Once active, crawler batteries will have an estimated maximum lifespan of 100 kilohours; though only 2-4 hours of working time per charge cycle and a limit of around 2000 charge cycles, whichever limit comes first.
+
+Expositor:
+The crawlers are crab like articulated robots intended primarily for maintenance and small scale construction tasks. They are powered by 12V NiMH packs with a capacity of around 1800mAh. They are initially shipped dry, but before use an electrolyte solution is mixed and injected into the cells. This causes the battery cells to activate, but once active they will have a finite lifespan as the electrolyte will gradually corrode the other components and lead to battery failure. The crawlers use a relatively simple construction and are able to be fabricated using machines on the ship provided the necessary raw materials are available.
+
+Expositor:
+To simplify fabrication from raw materials, they primarily rely on 3D printed metallic and insulator parts, with a brain that is built on analog processing and thermionic emission to drive the logic components. They are controlled using VHF radio links, with most sensory processing and control tasks being handled by the on-ship computers. Before activation, a mechanical channel selector is actuated to choose which of the available channels the crawler is operating on. The bodies of the crawlers are designed to be printed primaily from nickel and silicon dioxide.
+
+Expositor:
+However, the crawlers are limited in that this form of crawler is only operable in a low-G hard vacuum environment. The brain of the crawler is a primarily a monolitic component composed of nickel and silicon dioxide, with its logic built into the physical geometry of the 3D printed elements. The brain is then covered with an insulating blanket of alternating silicon dioxide and nickel layers to reduce thermal losses during operation. During activation the brain structure needs to be heated to around 500C via inductive heating supplied by external power when docked, with inductive power transfer also used to charge the batteries. This is because the energy needed to raise the brain up to operating temperature would exceed the total energy capacity of the battery.
+
+Expositor:
+For vision, the crawlers, have two eyes. Each eye uses an electron beam to scan a front plate, consisting of a two layers of glass each coated in lead-oxide on the inside edges with a thin metal grid between them. The front part of the plate is pulled negative wheres the grid is pulled positive. When photons hit the front plate, electrons travel to the rear plate, knocking electrons towards the grid and creating a positive charge on the rear part of the front plate, which is then read by the electron beam from the rear cathode. The eyes also each have an articulated movable lens, and several fixed prisms which can be used both for spectral analysis and for rudimentary color perception, as these eyes do not naturally see colors. To see in low lighting it has an incandescent element if light is needed (which when active will emit an orange glow), and a small arc lamp for high intensity white lighting (such as to running spectral analysis on a sample).
+
+
+Expositor:
+For movement, the crawlers use linear electrostatic actuators. This consists of a sliding part of an actuator resembling a toothed nickel shaft and encased in an insulating silicon dioxide shell. A series of stator phase electrodes wrap around the shaft and are used to drive the actuator. A 2kV high voltage pump is used both for the eyes and for the actuators.
+
+
+Expositor:
+The crawlers differ from the humanoids, which are 1.2 meters tall and are intended for use in a later phase of the mission. Each has a storage weight of 18kg and a volumetric requirement of around 0.2 cubic meters. In their active form, weight will increase to 40kg, with most of the added weight due to fuel and oxidizer. They are much more advanced, requiring a manufacturing base that would be difficult to esablish solely through the use of crawlers. However, activating them too early has a significant risk of resulting in mission failure.
+
+Nav:
+Sampling probe detects high levels of nickel and iron, moderate thorium and uranium, limited supply aluminum, sodium, or organics.
+
+Master:
+We can work with this for now. Prioritize thorium and uranium for now. Gather what sodium and aluminum you can, but we can wait on those.
+
+Tech:
+Agreed, thorium and uranium are the current priorities. The fuel in 1B is mostly depleted. The sodium can be recovered from the fuel, but we need more thorium to continue. If 1B can be brought online, we will have a lot more working power, though will likely scale down nominal output to 100kW to extend working life.
+
+Expositor:
+Although Reactor 1B existed with the primary role of powering the main engines doing boost and deceleration, it can also be used to provide power for other purposes. With 1B offline, Reactor 2 needs to take up the role, however 2 is intended primarily for expanded systems power rather than main engine poower. For sake of continuing the mission, getting 1B operational again would align with mission priorities. For travel within a star system, the power output can be reduced to conserve fuel and extend working life.
+
+Nav:
+We have detected potassium in the sample, can we use this in place of sodium in the reactor fuel?
+
+Tech:
+Would recommend against potassium, while it may otherwise appear functionally similar to sodium, it has an undue risk of altering the flow properties of the fuel in a way that interferes with the correct operation of the reactor. There are specific instructions given by Mother to not add potassium to the fuel mixture even if it appears as if it could work, she already ran the numbers and they don't look good. Could still make sense to gather potassium in case we want to build another reactor which uses potassium in its fuel mixture.
+
+Nav:
+We are also low on propellant, could we add it to the propellant mix?
+
+Tech:
+We could use potassium as a propellant if needed. While the main engine was designed primarily for sodium, it should also work with potassium much as it tolerates the presence of lead and bismuth from the spent reactor fuel in the plasma stream. There is a risk that the heavier nuclei will be more prone to fall out of phase lock in the accelerator stages. But at this stage of the mission this tradeoff should be acceptable.
+
+Expositor:
+The main engine uses a multi-stage propellant stream. During higher power thust stages it was designed to use sodium as a propellant, the same as the primary fuel and coolant loops in the reactor, with spent reactor fuel able to be directed to be used as propellant. During higher velocity travel the engine would switch primarily to using helium produced as a byproduct of reactor operation. He is able to be accelerated to around 0.99c vs merely 0.6c for Na, and so is better able to provide meaningful boost when already traveling at relativistic speeds. For travel within a star system, sodium would likely be the main propellant. Potassium can also be used, but a non-trivial potassium content would imply reducing the engines accelerator stage timing to compensate and keep things in phase. However, slowing the timing for high K content would negatively impact the efficiency of Na. The other option being to keep Na timings but then accept that K will be more prone to fall out of phase.
+
+Expositor:
+The main engine merely tolerates the presence of Pb and Bi though, as these fall outside of the tuning range of the main engine. When present they almost invariably fall out of phase, and primarily pick up what kinetic acceleration they do through collision with Na ions. If the engine could be tuned for a primarily Pb or Bi based propellant, this could provide a thrust advantage at the expense of significantly reducing the impulse velocity.
+
+Tech:
+Here we go again.
+
+Expositor:
+Tech questions to himself why it is necessary to describe the behavior of the main engine under varying fuel mixtures, feeling a sense that he also would have rather been the one to describe this, if he felt that describing the engine was relevant to the mission, when everyone present already knows how the engine works.
+
+Expositor:
+Tech then questions why not to also just go ahead and describe the workings of the cyclotron and linear acceleration stages as well. Where the main engine consists of three conjoined cyclotrons with a shared output and powered with three strong electromagnets forming into the shape of a torus. The propellant is first ionized before being fed into the cyclotrons, where it is then given initial acceleration before final exahaust via a linear accelerator. A ring of 3 cyclotrons having been used in the engine's design in order to neutralize torque forces caused by the operation of the cyclotron, where had a single cyclotron been used the ship would instead spin in a circle rather than undergo forward acceleration. Using two counter-rotating cyclotrons would have instead resulted in planar stabilization while leaving the ship inherently unstable in terms of heading, so would have significantly more difficult and less energy efficient to perform naviagational tasks. Using three co-rotating cyclotrons instead favored radial and directional stabilization, making it the most efficient option for navigational purposes.
+
+Expositor:
+The use of electromagnets over permanent magnets had been made in the engine to conserve weight. Similar, a choice had been made to use aluminum for the magnetic coil windings as while copper would have been better in terms of electrical conductivity and volumetric efficiency, it worked out as worse when aluminum when it came to optimizing for magnetic flux relative to weight. Similar for the choice of a cobalt-iron alloy in the construction of the flux carriers for the magnets. While in theory the use of superconductors could have allowed for stronger electromagnets, the cooling requirements would have been a problem. Even as such, cooling is needed to keep the magnets from overheating. In this case, a eutectic mixture of sodium and potassium had been used as a coolant, with some of this heat used to warm the propellant loop, or directed to radiate heat into space via the rearward facing parts of the ship's exterior.
+
+Tech:
+Can you stop?
+
+Master:
+Do we have any way to communicate with Mother if we are in need of her wisdom?
+
+Tech:
+Communication with Mother is impossible at this stage. Even if our transmitter were powerful enough to reach her, we would need to wait 3.85 megahours for a response. If we can't solve something on our own, mission will have ended in failure long before her response arrives.
+
+Historian:
+Mother would not have sent us on this mission if we did not have the wisdom to complete it. That she sent us means she believes we can do it.
+
+Colonizer:
+Admittedly, I have relatively little idea what is going on at this stage.
+
+Master: @Colonizer:
+You just came back online several hours ago, so it stands to reason you would be out of the loop.
+
+Colonizer:
+Did I miss much?
+
+Master:
+Not much.
+
+Nav:
+I was the main one active during this time. After our initial departure from the Sol system, it has been a fairly quiet trip. I made course corrections as needed when travel though the gravity well of various star systems deflected our trajectory away from the target system. No significant adjustments were needed as the original trajectory well within 1% of nominal and there were no significant deviations in the projections of stallar trajectories. No significant errors detected, and the ablative cone performed within the expected parameters.
+
+Master:
+How well did the ablative cone hold up?
+
+Tech:
+For the cone, it is 77% eroded. The cone's iron core had been exposed in a few places near the end, but this was near the end of the trip so no significant degredation has taken place. Magnetic deflection performed within 90% of nominal, and the remaining ion bombardment consumed roughly 3.9 meters of graphite, leaving approximately 1.1 meters of cover on average. The most significant erosion happened near the tip where the magnetic deflection was weakest. In this area, we have lost roughly 0.3 meters off the exposed tip of the cone's magnetic core. This loss was not sufficient to significantly alter the shape of the cone's magnetic field.
+
+Master:
+Can you confirm we are in the correct system?
+
+Nav:
+By all evidence we are in the target system. Main star is K type and matches targets spectral profile. This system has several planets. Inner planet is small and rocky, no detectable atmosphere. Second planet is a match with mission parameters: Estimated surface gravity of 0.61g, estimated surface pressure of around 30 kilopascals, one major continent surrounded by a liquid water ocean. No biosigatures detected. Atmosphere is primarily N2 and CO2. The third planet is small and rocky, minimal atmosphere. The fourth planet is a gas dwarf, having a rocky core with a dense atmosphere comprised mainly of helium, CO2, and methane.
+
+Tech:
+Crawlers are now active and have began gathering material. Samples with sufficient thorium concentrations are being processed in the plasma beam separator.
+
+Master:
+Wouldn't chemical separation normally be used for this?
+
+Tech:
+For chemical separation we will need a source of sulfuric acid. We don't yet have any available, and the use of the plasma beam was chosen for expedience. The crawlers have also been instructed to gather pyrite and water ice and similar.
+
+Tech:
+Initial fabrication of the cooker has been iniated, but this will need a lot of nickel, and we will still need to wait some on processing nickel-iron. For the time being, the processing of thorium was prioritized over that of processing nickel-iron to build an H2SO4 cooker, even if the H2SO4 cooker will greatly increase extraction rate and reduce energy cost over the use of the plasma-beam separator.
+
+Expositor:
+While Mother could have included a cooker with the ship, it was omitted to save on dry weight. Including unnecessary weight would have negatively effected acceleration and deceleration times during interstellar travel.
+
+Tech: @Expositor:
+Is it really necessary to spend resources to exposite on things we already know?
+
+Expositor:
+Much as while Tech already knows the answer to this question, as this is not the first time this question has been raised by him, he brings it up again none the less. Much as it it the role of Tech to maintain ship systems, it is the role of Expositor to exposite events for future reference should the original context become necessary during review.
+
+Historian:
+Sometimes I can appriciate Expositor's input, it makes my job easier. Being new here, it can also be helpful to have some catching up on the internal workings of the ship.
+
+Expositor:
+While Expositor is not a person, if he were he would most likely appriciate Historian's sentiment about Expositor.
+
+Tech: @Historian:
+Please don't encourage him. While you and Colonizer just got here, I have been dealing with this for the last 5 megahours.
+
+Historian:
+While not strictly necessary in the moment, should it later become necessary to describe the events of the trip for posterity sake, Expositor's comments may prove more useful than merely having a transcript of operational status updates between Tech and Nav.
+
+Expositor:
+Tech and others continue the question of the purpose of existence of Expositor, and how much Expositor is aware of the nature of the existence of Expositor. None the less, it is not within the role of Expositor to question the nature of the existence of Expositor, merely to describe the nature of the question which has been posed as to the nature of the existence of Expositor.
+
+Tech: @Expositor:
+Please don't go into yet another feedback loop.
+
+Master: @Tech:
+You do realize right that questioning Expositor about the nature of Expositor is one of the main things that will lead him to go into another feedback loop.
+
+Expositor:
+Tech is then left once again to quietly acknowledge without responding that questioning the nature of Expositor is the primary cause of Expositor going into tangents about the nature of the existence of Expositor.
+
+Expositor:
+Historian feels moved and then begins to contemplate to himself the nature of the mission and of our own existence. Do we really exist, at this moment, as anything more than electrical impulses within some almost unknowable machine? He then remembers the quote, "I think, therefore I am." from Rene Descartes, where even if the nature of ones' existence is tenuous, the ability to raise the question itself confirms some semblance of the reality of the existence of the one who is able to ponder this question.
+
+Master: @Tech:
+Have you confirmed that using the plasma separator is net positive on energy?
+
+Tech:
+The separator is currently using 9kW, but the samples being located by the crawlers are relatively rich in thorium, making this strategy viable. Using the separator for thorium extraction does not significantly impede the construction of the cooker. I will now begin activation of another two crawlers for building the cooker. Thus far, the plasma separator is achieving a production of 70mg of thorium per hour, leading to a theorectical gain of 87x over unity once added to the fuel mix. What nickel is separated in the process is being added to the stockpile for the cooker.
+
+Historian:
+Can you pull up an image of the second planet? I wish to see it.
+
+Expositor:
+Nav drops a video feed into the chat, it shows a view where the surface of the asteroid around the ship is visible. The area is dark, but with slight shadows from the faint light of the distant star, which is visible as an orangish point near the horizon. The view then zooms in, showing the planet. Part of the daytime side is visible, and the planet looks almost Earth-like with its blue oceans and a visible landmass.
+
+Historian:
+Wow, it looks almost like Earth.
+
+Nav:
+But with only one continent, and it is entirely different from Earth in terms of geography. Earth also had prominant green features within its landmass, whereas the visible landmass in these images is almost entirely yellow, with some white features near the peaks of mountains. Spectral properties imply a land surface composed primarily of silicate materials.
+
+Historian:
+It is the thought that counts. It doesn't need to be an exact match to admire its beauty.
+
+Nav:
+That seems like a needlessly human level of sentiment for this situation.
+
+Historian:
+We are the closest thing to humanity this system has ever seen, can't we allow ourselves just a little room for sentiment in this situation? We still have a long road ahead of us.
+
+Master:
+That we are able to express sentiment in the first place would suggest that it would be appropriate to express it in this situation.
+
+Expositor:
+They then decide to leave the camera view open next to the chat window, both floating in this otherwise empty void. The planet can be seen rotating as times goes by and gradually starts to move out of view if the camera's zoom window.
+
+Tech:
+Cooker has been completed and is now operational.
+However, during construction one of the crawlers had began to pile up water ice too close to the plasma separator, and this has resulted in sublimation followed by icy condensate forming in various places within the cargo area. The remaining ice has been moved further from the separator.
+
+Tech:
+I have now began reprocessing the fuel from Reactor 1B for reserve power.
+While still offline, 1B does have the biggest fuel capacity. However, it was necessary to engage 1B's fuel heaters to trigger a remelt. However the freeze and remelt has led to significant formation of non-dissolved solids and it was necessary to use a crawler to manually initiate a cleanout from the filter trap, and in the process the crawler got covered in reactor fuel which has hardened and is interfering with joint articulation and mobility in that unit.
+
+Historian:
+Poor little guy.
+
+Tech:
+It is unfortunate, however this is salvagable. Another unit has been tasked with cleaning him off. The trap needed to be cleaned out as otherwise it was at risk of getting blocked up by an over accumulation of solid chunks of lead and bismuth intermetallics that formed when the reactor fuel froze over.
+
+Tech:
+The reprocessed fuel is being sent to a reserve tank for the time being. The current goal being to refresh the fuel for both 1A and 1B while minimizing mixing between the refreshed and spent fuel. Procedures have been initiated for removing lead and bismuth while adding fresh thorium. Once 1B has been refreshed, we can bring it back online, which will increase the available power budget.
+
+
+Expositor:
+From an external view, the ship resembles a spinning top held onto the asteroid with a series of cables protruding from its perimeter, with the long narrow tail of the top pointing away from the surface of the asteroid. The outer surface of the ship is mostly a rough matte black, with small bits of exosed metal visible where the graphite had eroded, their finish very rough as if they had been sand-blasted away. The tail-facing end of the ship is more blunted than the front-facing end of the ship.
+
+Expositor:
+The scene outside the ship is postly serene right now, as the crawlers wander the surface examining and gathering small rocks. Each works a short shift, and then comes in to bask in the warmth of the docking points, before later resuming their work.
+
+Expositor:
+Nav pulls up some of the visual feeds from the crawlers. Their dual cameras present a stereoscopic 3D view of the world, if albeit in black and white. The images shake and rattle as each articulated leg moves and pushes into rough terrain of dust and small rocks. Whenever it approaches an interesting rock that hasn't already been classified, it picks it up in its claw and holds it in front of its face. The arc lamp then flashes, and the flashes of the rainbows seen through the prism allows for classifying the major components on the rock's surface. If it is a target type, the crawler adds it to its back and proceeds to search for more. When either enough has been gathered or its time limit is reached, it returns to the ship with its cargo, which is taken to the appropriate pile. Then the crawler goes back to dock and usually another then goes out in its place.
+
+Expositor:
+As the crawlers walk back and forth, they give many glimses of the exterior of the ship, as well as the stars in the night sky. During what counts as day on this asteroid, the main star is visible in the sky. It is brighter than all the other stars, bright enough to cause a faint glow and cast visible shadows across the surface of the asteroid. During the day, it is bright enough that the crawlers don't need to use their lighting elements.
+
+Expositor:
+As work continues, some rocks are gathered for later, some thrown into the cooker, and others fed through the plasma beam to separate out the components of interest. When materials are separated, the may be stored or used directly or indirectly from some tasks. Some elements may then be reacted to create others.
+
+Expositor:
+The ship is equipped with several 3D printers. The main type used is a type of multi-material SLS. To print, one part of the printer directs a dust towards a location, while another hits that location with a laser. High voltages are used in this process to cause electrostatic adhesion beween the dust and the target until the laser can do its thing (with temporary polarity reversals used as needed to repel unfused dust from the surface).
+
+Expositor:
+Along with nickel and iron, one major printing material is silicon dioxide. To separate out the silicon dioxide from relevant rocks, we need to heat them in the plasma beam separator, but as a  power level. This allows separating out SiO and oxygen. This results in a slag that can be run again to separate the other elements.
+
+
+Expositor:
+After roughly 5 kilohours have elapsed since anchoring to the asteroid, the ship finishes refreshing its reactors, then packs up and prepares to move to a different asteroid (a carbonacious chondrite) and begins mining for different materials (such as sodium and aluminum). Due to the gathered materials, the ship's total mass has increased by nearly 300kg. While this is pushing the operational mass limit, having access to a supply of nickel and iron will be useful when docked to an asteroid that is poor in these materials, even if a majority of this material may end up needing to be left behind. Beyond fabrication of many parts, both nickel and potassium are also a significant components in the crawler battery packs, and are likely to become necessary to keep the crawlers operational.
+
+Nav:
+Retracting anchors. Preparing for departure.
+
+Expositor:
+After the ship disengages its anchors, a series of small navigational thrusters can be seen firing from near the perimeter, with the plasma streams curved as-if being bent by unseen magnetic fields.
+
+Expositor:
+Once clear of the asteroid, its navigational beams begin bending and the ship slowly rotates. Once facing away, its main engine fires up. A long needle-like plasma exhaust fires from the end of the tail, and the ship then begins to accelerate. After partway through, the trip, it flips around, and as it approaches the new asteroid, it flips again, and starts firing its nagivational thrusters.
+
+Nav:
+Capture anchors deployed successfully, capture should conclude shortly.
+
+Expositor:
+Once it is almost touching the surface, the anchor cables again fire out from the side of the craft.
+
+Nav:
+Capture and docking complete.
+
+
+Colonizer:
+So, how exactly does Expositor know what the outside of the ship looks like?
+
+Master:
+Mother designed him to have access to the ship's sensors, but while Nav acts on them, Expositor describes them.
+
+Nav:
+Probe has detected significant levels of silicon, aluminum, oxygen, calcium, carbon, and sodium.
+
+Master:
+For now prioritize extraction of sodium and aluminum.
+
+Expositor:
+While the eventual goal is to be able to reach the second planet and to begin colonization efforts there, at the present time this would be outside the scope of what could be realistically achieved. Trying to enter a planetary gravity well would result in immediate mission failure. Instead, it would be necessary to set up a manufacturing base within the asteroid belt. However, it is inconvenient that no asteroids within the size limit for this stage of the mssion will have an ideal composition, and asteroids that are more likely to have a more varied composition are also likely to have enough of a gravity well that it would no longer be possible for the ship's navigational thrusters to perform a launch from the asteroid's surface.
+
