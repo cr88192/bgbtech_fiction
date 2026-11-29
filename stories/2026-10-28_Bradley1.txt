@@ -1,3 +1,12 @@
+This is more of an experimental writing structure.
+* Note that Brad is meant as a somewhat flawed character.
+* So, this is more a story about Brad.
+** It would be incorrect to categorize him as the 'hero' of the story.
+** There are no heroes or villains here.
+
+
+=== The Old World ===
+
 There was a man named Brad (Bradley). Brad was a manly man in his own mind, the kind of man that the ladies would dream after. He was well built, muscular due to his regular workouts, and would present an outward interest in manly things (like cars and sports). They kind of guy who would hang off the tailgate of his pickup with a beer in one hand and have conversations with his friends about things like football.
 
 He had recently broken up with his girlfriend, Kandy (Kandace), but it was no bother, he could find another. Things with Kandy had started getting complicated, and their illusion of a relationship had started to show cracks. In reality, neither of them were much into the other, they just sort of put on the facade of a relationship each for their own reasons. In public, they were together, but Kandy actually spent more of her time with Mindy, and Brad often spent more if his personal time with Trey (Treyvone) but Brad preferred to keep their relationship hidden.
@@ -22,6 +31,14 @@ Brad could have Kandy around bringing him beer and similar, while he hung out wi
 
 Whatever was going on, Brad would take selfies and post them to his feed, or would vlog about whatever he was doing, and his workouts at the gym. He was a self-described influencer, though his follower count was fairly modest and he had yet to get any sponsorship deals to promote "merch", where it is usually a sign someone has made it as an influencer when companies start asking them to promote products in exchange for payout.
 
+However, despite his image, and the version of his life he posted to social media, when no one was looking he would change. He would scroll the feeds, and keep scrolling, looking at posts and watching the endless stream of videos fed to him by an unseen entity solely identified as "the algorithm".
+
+When the day came, he would get back at it, socializing and posting, in the hope that if he kept posting, eventually he might be able to escape the looming threat in the back of the room, the threat that creeps ever closer but he dare not acknowledge, that of his own irrelevance. To him, life was a stage, and as the light shined on him, he felt it would keep the shadows away. But as the light shined brighter, the darker this shadow would seem to become.
+
+He would not admit this though, as he felt to admit this shadow would give it power. He tried to be the person he felt people wanted him to be.
+
+
+=== The Jump ===
 
 One day, Brad was walking along one of his usual routes, and stopped in one of his usual spots to admire the sunset. In this spot, he was walking along a walking trail, and there was a spot with guard rail, which opened up into a nice view. He could see the city below, and in the distance he could see a large body of water. From his location, he couldn't see the sun from this location, but none the less it made a nice looking effect in the sky at around this time of day. This area, while still surrounded by the city, was a relatively intact wooded hill, with a spiral path leading to its summit. At the summit, there is a gazebo and a grouping of wooden park benches and tables. However, though designed to look rustic, the tables and benches had been sealed with resin both as weatherproofing and to prevent splinters (which could lead to a potential for liability if anyone were to become injured by the splintering wood and decided to press charges).
 
@@ -83,6 +100,8 @@ Trey was still aware that even in their world of outward public acceptance and p
 For the version of Brad who was previously living this timeline, this wasn't actually the first time he ran off. He was the type who would sometimes work himself into a frenzy over something almost entirely consequential, then run off somewhere, and then usually just reappear and act as if nothing had happened and would generally be unwilling to talk about it, or would come back with some far fetched tale about what had happened. This was just sort of the same kind of erratic behavior they had come to expect from him. Though, Trey already knew, this time was a little different, that this was not the same version of Brad he had known before, and that some of the things said by the previous Brads may have had some basis.
 
 
+=== Media ===
+
 Brad then goes and watches more TV, finding it an almost surreal mix of imagery, the shows he knew replaced with things like shows involving drag queens walking the runway in fashion shows. On another channel, he finds one where a woman in a cat outfit straps up a man in a wolf outfit in a "yiff dungeon", striking his exposed rear end a few times with a whip before laying the table flat and proceeding to stradle him. At this, Brad turns the channel as he thinks he has seen enough of this.
 
 On another channel, he finds "Adventures of Goh-Tse Man" which is an animated show about a sort of mystical martial arts man who practices the art of "Goh=Tse" which allows, among other things, him to stash impossibly large objects in his rectum, which effectively functions as its own pocket dimension (with spatial warping to allow entry/exit). He has a sidekick which comments about the size of something "It is too big, I wouldn't want you to be hurt." at which "Goh-Tse Man" responds "It is never too big for me." he then proceeds to go into the water in an orca pen and strech himself out so far that an orca can swim in (also taking much of the water with him), and he then takes it to the ocean where he bends over and spreads it before the orca jumps out into the ocean with a dramatic splash of water. The show is animated is a sort of pseudo Anime style, where they take time to slow-mo the immense splash of water erupting from his rear end in the process, to really focus in on all the water droplets. He then lets out a gasp, and at the end of the episode admits that maybe this was a bit large even for him. One of the recurring villains is "Human Habitube" who in a magical mishap involving pet supplies gets combined with the contents of a pet store, and is also his own walking colony of a large number of live hamsters. Sometimes hamsters may spontaneously pop out from various orifices to look around briefly and then disappear again. It is not really explained how random orifices connect to the pocket space where all the hamsters live. In his case, rather than trying to learn the mystical art properly, he tried to speed through it by using a magical tablet to unlock the powers all at once, which he then used while trying to steal a safe from a pet store near the hamster section, and then basically lost control of the powers and pulled a Kirby on that section of the store. Most of the things he does then end up being hamster themed (and he doesn't hold back from absorbing more pet supplies even if he expresses some level of regret at his transformation into what he has become).
@@ -122,6 +141,7 @@ He pulls out one of the maroon discs and puts it in the player. On the disk, it 
 Brad then starts to wonder what ever happened to his alternate self. Seemingly Kandy believes he is the other Brad, but has experienced some sort of mental break rather than having jumped between timelines.
 
 
+=== Computers ===
 
 Though, despite this world resembling his own, other differences keep creeping in. He has yet to admit to Trey that he doesn't know how the computers work in this world. The basic GUI is similar, but nothing else is familiar. He doesn't know how to go on the internet or even necessarily what will be on the internet when he gets there. When the computer starts up, he sees a logo of a red and white ball, and then it is at a desktop. Despite Brad's poking at the various icons, seemingly a web browser is nowhere to be found. He has sometimes watched what Trey does, but has still yet to see any sign of a web browser. From what he could gather Trey kept doing everything through the file browser.
 
@@ -195,9 +215,12 @@ So, one might first use "SetKeyboard REPEAT 4 DELAY 50" or similar, and then use
 So, to gain entry, upon opening the connection, they see "user: " and traditionally type "root". Then upon seeing "password: ", press 'a' while simultaneously hitting a button on a stopwatch. Once it hits 66 seconds, they release 'a' and hit return. If all has gone well, they are greeted with the all important "# ".
 
 
+
+=== Brad's Smartphone ===
+
 Brad notices that there are no smartphones anywhere to be seen, and what cellphones do exist look more like something from the year 2000, with a clamshell design, keypad, and antenna. Rather than charging with a USB cable, they would instead charge with a base that would use a mechanical latch to hold the phone in place against the charching contacts, which would automatically release and partially eject the phone from the charger, breaking contact with the charging contacts once the batteries are charged.
 
-So, when Trey comes home, he would take his phone and press it into the charger until it clicks into place. Some time later, there would then be an audible clack once it is done. Once it pops up, the phone would be notably warm to the touch, as the charger senses the temperature rise of the batteries to know when the cycle is done. Otherwise the dock is a fairly dumb devices, with 7.2v across a pair of springy nickel contacts, a latch, and an ejector spring in the bottom. In this case, 7.2v would spread up to 1.8v across a pack with four NiMH cells.
+So, when Trey comes home from work, he would take his phone and press it into the charger until it clicks into place. Some time later, there would then be an audible clack once it is done. Once it pops up, the phone would be notably warm to the touch, as the charger senses the temperature rise of the batteries to know when the cycle is done. Otherwise the dock is a fairly dumb devices, with 7.2v across a pair of springy nickel contacts, a latch, and an ejector spring in the bottom. In this case, 7.2v would spread up to 1.8v across a pack with four NiMH cells.
 
 The phone's screen is also fairly rudimentary looking, displaying numbers and text across what is effectively a glorified 14 segment display with glowing blue-green segments with a roughly 20x8 character grid. The phone is able to send and recieve text messages, as well as phone calls, but little beyond this.
 
@@ -214,6 +237,9 @@ The man also quickly recognizes the 'M' logo on the back, it being an old logo o
 The old man stares closely at the back of the PCB, after first removing a plastic shroud concealing it that was held in place using a number of tiny philips head screws, and he also stares at the LiPo battery, and silently begins silently freaking out a little. There is a big black chip on the board, also showing the M logo, seemingly bonded directly to the PCB. The battery lists its specs on the back, as a 3.7v LiON NMC cell with 5.0 Ah, and "Made in China" with some weirdly strange looking certification logos.
 
 A moment later, he is calling some other people, and then quickly offers to pay Brad a large sum of money if he can take it for further study, with more to come if they confirm its authenticity. Trey encourages Brad to accept the offer, and so reluctantly he parts ways with his smartphone, and thus the only remaining physical connection to his home timeline.
+
+After agreeing to the trade, the man has both Brad and Trey sign NDAs, and agrees to pay $50k up front, with an additional $200k to follow once its authenticity is confirmed, plus royalties subject to future negotiation.
+
 
 In this case, its nature as an artifact worthy of study is in its details. In this world, they have flat displays, but the displays they have are based on more advanced form of Plasma and VFD technology (and, even then, their mobile phone screens are still typically character-oriented screens, rather than what is essentially a tiny HDTV). The screens they have aren't quite that thin (they would still need a solid 5mm or so to fake it with a tiny plasma screen). There also wouldn't be an easy way to even fake having such a battery, and more so that the whole UI is seemingly being run inside the phone rather than being broadcast over the air from a nearby desktop PC or similar. So, with a live demo, it is obvious that they don't even really have the technology to fake such a device. And, even if the device itself were faked, the technology used to build such a fake would still itself be worthy of study.
 
@@ -243,6 +269,8 @@ As they begin to look at the ELF headers, they start to notice that it still has
 Rumors then begin to circulate among the engineers, though none stated openly, that they may be looking at a piece of technology originating from outside their universe.
 
 
+=== Pocket-Deck ===
+
 Back with Brad and Trey, Kandy and Mindy come over again, somewhat dismayed. Kandy says, bluntly, "Can either of you tell us why guys in suits are crashing around my apartment looking for pieces of exotic technology?"
 
 Brad responds, "Yeah, they got ahold of my phone.", "OK?", "When I was in my own world, I lived in what is now your apartment, and used my phone to take various pictures while there. They may have been able to figure out the location from the pictures.", "Wait, your phone had a camera?"
@@ -259,7 +287,15 @@ In this case, while most people could still afford PCs, the average price point 
 
 Since Brad lost his phone, and since Brad seemed more inclined to mobile computing, Trey went and got him something that would serve a comparable role in their world, a device known as a Pocket-Deck. Brad doesn't really know what to make of it, as it has a design more like that of a hybrid of an oversized graphing calculator and the original GameBoy. It has a bright full-color screen at the top, albeit not a particularly large one (around 2.375 x 1.76 inches), with much of the device's surface actually being used up by the keyboard, which itself has a very nonstandard layout. Rather than using a touchscreen or similar, its GUI can be operated by a built-in trackball. There is also drive on the side of the device that takes magneto-optical disks which resemble floppy disks. To compensate for the not particularly large screen, there is also a clip-on Fresnel magnifier, which makes the screen easier to see (emulating the look of a 12 inch screen) but obscures the ability to as easily see the trackball or keyboard and depends on the user being at the right position and distance. It also doesn't escape Brad's notice that there is a bump on the device just behind the screen, like they just sort of shoved a tiny CRT monitor into the thing.
 
+The designers went with a CRT in this case because it was otherwise difficult to pull off resolutions like 1280x1024 with a 2.375" screen-size their available LCD or VFD tech. The screen in this case, however, forsakes the use of a shadow mask or aperature grille and instead patterns the colors into the phosphors as alternating color bands and uses oscillators to modulate the beam according to the color. During start-up, several concealed photosensors are used to calibrate the deflection and color output.
+
+On power up, it initially displays output that displays in black and white and fades in as the CRT warms, then once the screen has fully faded in (typically showing the red and white ball as gray and white), there is a monetary flash on screen (as it runs the calibration process, which is done dynamically using the "racing the beam" strategy), after which the splash screen switches to full color and is a more accurate fit to the physical screen geometry. The user can't really see it, but in this fraction of a moment, the hardware displays known patterns and positions the horizontal and vertical deflection per line, then uses other patterns displaying colors to calibrate the color oscilators. The process happens too quickly for a human to visually register what is happening.
+
+
 Brad makes the observation that while it has a built in charger, it also has removable batteries. To his disbelief, when he looks under the battery cover, they are four D-cells. It comes with a charger cable, as a 7.2V power brick with a barrel jack. Its charging philosophy is simple: If coord is plugged in, trickle charge batteries, if the temperature rises, stop charging, if the temperature drops, go into full charge. If in the field and the batteries are dead, the user can pop them out and add four new cells if they have some handy.
+
+The power brick is itself a little bulky, with a rated 10A output. This allows the device to be recharged in around 90 minutes. Here, 45 minute chaging would require a roughly 20A brick to achive a 2C charging rate, which is impractical.
+
 
 Brad doesn't want to speak ill of Trey's effort, but to him it feels very clunky compared with anything Brad is used to. There is no built-in camera, but there is a camera add-on that goes on the top.
 
@@ -277,6 +313,10 @@ But, then Brad is also left to suspect maybe that dealing with this sort of awkw
 
 Brad then brings it up to Trey, "You think the guy was so impressed with my phone because of how awkward and clunky all the tech is in this world?" Trey stops for a moment, before responding, "Sort of, but this isn't really the right way to take it. They didn't take it to use it, but to study it. That is also why he had us sign an NDA about it."
 
+Brad doesn't really get this, he always thought of it as something to be used, as a tool for self expression, not as something to be studied in its own right.
+
+
+=== The Artifact ===
 
 Back with the lab, the engineers studying the phone eventually reassemble it back into working order after learning what they needed from probing and studying its components. Early on a policy was decided that with such an artifact, investigations should be help as non-destructive and reversible as possible, as any irreversible damage to such an artifact would represent a significant loss.
 
@@ -284,9 +324,16 @@ However, they were also able to use their own technology to build functional moc
 
 However, they didn't return the original battery to the artifact, partly as even the attempt at non-destructive study of the original cell had still managed to momentarily short it, at which point it promptly caught fire and exploded. At this point, the engineers realized the others had in fact not figured out how to stabilize LiON technology, but were instead merely trying to mitigate its inherent instability. While the original battery had been retired to a special archival bag, they still had a fair bit of imagery from.
 
-They gathered what they knew, and were able to create some functionally analogous batteries using a sodium based chemistry for use in their mockups. Their mockups had also substituted a plasma screen in place of the OLED, and was running an ARM emulator on top of a Power ISA chip. It was bigger and heavier, closer in form to a small tablet than to a cellphone.
+They gathered what they knew, and were able to create some functionally analogous batteries using a sodium based chemistry for use in their mockups. Their mockups had also substituted a plasma screen in place of the OLED, and was running an ARM emulator on top of a Power ISA chip, running a clone of the original software. It was bigger and heavier, closer in form to a small tablet than to a cellphone.
+
+In terms of raw computational power, the Power ISA chips used are more powerful than the A53 cores in the original phone, but the higher computational power was needed to offset the emulation overhead. They also added an Ethernet port, barrel jack, magneto-optical drive, etc, with its internal storage via a hard drive.
+
 
 With their new cloned artifacts, they can hit a side button to wake it up, hit the magic pin sequence to unlock the device, and watch copies of Brad's videos. However, the engineers who have watched the videos mostly make notes about their contents. Some write descriptions such as, "Little of particular relevance. Former owner records himself working out from a low-upwards angle. Afterwards proceeds to talk about skin creams and the merits of a low carb high protien diet." There then emerges a long and systematic list of the contents of every one of the videos present on the artifact.
+
+Another video was annotated with "I don't even know how to describe what is going on here." In the video, he is vlogging while recording himself via the mirror in the gym, and another gym guy comes up and starts posing and duck-facing while in frame of the mirror. Brad then says, "Looks like I am getting frame mogged, time for an aura battle!" He then quickly sets up the phone on a recording tripod to get both of them, and they proceed to posture and duck face while some other guys join around to judge who is winning on 'aura'. Brad then finishes off the video by saying, "Looks like they sided with him, but we all know who the true winner was."
+
+The efforts to understand the software side of things, like how these apps and video playback actually work, is still an ongoing effort among the engineers.
 
 
 Some of the engineers then wrote up a report as to the artifact, raising the courage to describing its origin using a term that few like to use lightly:
@@ -307,6 +354,18 @@ None of them stops to think it could have been a person that moved between timel
 One of the pages explores another possibility, and shows a hand drawn picture of a phone inside a glass sphere surrounded by a bunch of glassware and tubes, with some arrows and labels listing "Liquid He" and "Superconducting magnet". But, then mentions that no evidence for the existence of such a setup has been encountered. The image is fairly obviously a scan of something that someone had drawn onto a piece of notebook paper, then scanned (leaving the residual traces of pixels from where the lines were, and visible circles of pixels from where the paper would go into a 3 ring binder).
 
 
+Another set of reports details the pervasive use of technologies within the wider culture, and speculates how each could likely be used and functions.
+
+There is a diagrams depicting a pair of wireless earbuds, speculation that the earbud case is also a charging dock, and speculates at the use of a low power digital network for wirelessly pairing these (and other similar devices) to devices like those of the artifact. They also note that both the artifact's Settings program and reverse engineering of the artifact's firmware have given evidence as to the nature of this interface, though its frequency and modulation remain unknown.
+
+An engineer's note under the diagram then suggests 8b/10b coding over a UHF QAM carrier as possible way to achieve a similar effect, with 900 MHz as one possible option. 
+
+Another engineer's note mentions that a radio sweep when using that option of the artifact's menu had detected pulses instead at 2400 MHz, so this was likely the target frequency, however the modulation was unknown, and that for practicality QAM at 900 MHz seems like a more viable option.
+
+A 3rd note claims to have achieved a successful pairing of a wireless speaker with a replica equiped with a transciever using the 900 MHz QAM method and the reverse engineered protocol, and recommends this option over 2400 MHz. They note that Apple had declared an intention to pursue this technology.
+
+
+=== Cable ===
 
 One time Brad is back to watching TV, but this time something is amiss. A number of the channels are no longer working, the image is garbled and rolling, generally unwatchable. He mentions this to Trey, and then Trey casually mentions they are going to need to pay a visit to the cable company to pick up a new descrambler module for the cable box. Brad is a little confused by this, but agrees to go along. Trey drives for a little while, before approaching a small building next to a large field. This field is covered in a large number of physically large satellite dishes all pointing in slightly different directions. It is a bit of an odd sight.
 
@@ -327,20 +386,21 @@ In this case, rather than trying to clone the module directly, the approach was 
 
 Other than this, there is still a market of people capturing shows and movies off of broadcasts and reselling bootleg copies. These operations are typically small scale and kept low-key, as someone making too much of a name for themselves will land them on the recieving end of a lawsuit.
 
-For higher-quality rips, direct capture onto recordable LaserDisc is preferred, but often the more budget friendly option is VHS. In these setups, they have VCRs which spin the head at roughly 7200 RPM for HD recording, and will typically use metal-film tape for the best quality. It is still possible to use the cheaper plastic film tape, but quality suffers.
+For higher-quality rips, direct capture onto recordable LaserDisc is preferred, but often the more budget friendly option is VHS. In these setups, they have VCRs which spin the head at roughly 7200 RPM for HD recording, and will typically use metal-film tape for the best quality. It is still possible to use the cheaper plastic film tape, but quality suffers. In this case, having the head spinning at a higher RPM allows higher quality though more densely packed stripes on the tape at the same linear tape speed as formerly used for SD VHS, which was needed to keep the recorded HD signals from looking terrible.
 
 Digitizing video requires specialized hardware. Typically to digitize video, the LD player or VCR plays the video at 1/4 speed, reducing the speed of the linear tape to 1/4 and dropping the head RPM to 1800 (the same as would be used during Standard Definition playback). The capture card then captures first into YUV 4:2:0 mode in internal framebuffers, which are read by the CPU and are LZ compressed before being stored onto the HDD.
 
 After the main capture is complete, the computer will go back over the video and re-encode the frames using the VQ codec, after which it may be posted to the relevant file servers.
 
 
+=== SCSI ===
 
 One day, Trey starts working on his computer. He flips the tower sideways, and pulls the side cover off. Brad casually takes a look. Things inside still look similar, just a bit off. The CPU cooler is a hulking beast, with a shrouded duct to carry air from the front of the case, towards the CPU cooler, and out the back of the case, with the CPU fan mounted onto the side of the CPU cooler rather than on the top.
 
 Trey pulls out a card, and the edge connector looks a little weird. At first brad doesn't say much, just notices the oddity of two levels of densely packed staggered pads on the edge connector, with multiple key slots along the card's length. He notices the card more, which looks like a video card with two VGA connectors. However, one of the connectors is labeled "IN" and is orange, whereas the "OUT" port is green. Trey pulls another card out of the box, and installs it into the slot. He then plugs the two VGA cables back into the card, which can be distinguished from the cable going to his monitor. There are also some makeshift colored dots on the cable, for orange vs green.
 
-
 Brad then catches sight of the absurdly large ribbon cables for the hard drives and CD drive. He then points in the general direction and asks, "What is with that?", "That, is a hard drive...", "No I meant, that absolute unit of a ribbon cable connected to it.", "SCSI. You telling me you don't have this in your world?", "We use SATA, the cables are like a half inch wide, not so much 3 inches. There were older computers with ribbon cables, but they were narrower than this.", Trey thinks he knows what Brad is talking about, and responds, "Our early HDDs had narrow ribbon cables as well, but those drivers were terrible, and then we had these." However, Trey was actually thinking about the older ST-506 style drives, with a pair of ribbon cables, rather than being aware of the PATA/IDE cables that Brad was talking about. In this world, neither PCI nor IDE having happened. In some newer computers, there is a narrower form of the SCSI cables (where they had abandoned the single wide ribbon cable for a sheathed stack of narrower cables, giving a cable roughly 1" wide by 1/4" tall), but they are not the type being used in Trey's computer.
+
 
 Later that night, Brad wanders out to find Trey watching TV this time.
 Brad joins him, but doesn't say much at first. Brad doesn't immediately recognize the show. Trey says, "The other you didn't like this show.", "I don't know what I am looking at."
@@ -360,4 +420,29 @@ The teens have also seen the captain talking into his ring, but thus far the sho
 Otherwise, the visual style is somewhat surreal, and Brad still questions what exactly they are watching. Trey casually comments that the queen and witch are actually the same person, but whos appearance changes depending on the time of day.
 
 Brad continues on, just not what sure to make of this. It is like a fantasy quest epic made with decidedly low budget practical effects and the occasional use of particularly bad CGI effects for some of the magic spells. Though, most of the time, the magic was pulled off through the use of physical props and pyrotechnics. In Trey's mind, the inherent badness of some of the effects is part of the charm of some of these shows.
+
+While they are there, Trey mentions, "Otherwise, something showed up for you." and hands Brad the box. He opens it up, and inside finds a tablet in the shape of a giant smartphone. It is a little thicker and heavier than a tablet from his home timeline, but is otherwise still recognizable, and seems to have a solid aluminum shell screwed down with hex screws.
+
+It comes with a charging cord and other accessories. It also came with an ethernet cable, and Brad then notices that it lacks a USB OTG port, but in its place is a barrel jack power connector and RJ45 ethernet port.
+
+He hits the button, and is faced with the android lock-screen, and then making a wild guess finds that his old pin still works on it; and that all his old stuff is still present.
+
+Trey looks at the note that came with it, and comments that this is a cloned emulation platform of the original artifact. The notes also note the absense of a mouse or keyboard support, but that the engineers have yet to figure out how to interface these with the artifact's OS; so the PS/2 port is non-functional in this version. They note the existence of an incomplete replica OS based on a modified BSD that will have mouse and keyboard support.
+
+He does find at least that they managed to clone the camera and make this part work, even if the image quality isn't great. Rather than saving instantly and silently, taking a picture has obvious sounds from a magneto optical drive that has replaced the role of the SDcard (with the eMMC having been replaced with a small HDD).
+
+Brad notices that while they had seemingly copied many of the aspects of the phone, the ways in which it differs leave Brad to question if they kind of missed the point in a few areas.
+
+Brad then tries plugging in the Ethernet and Opening up Chrome, only to find that the default Google homepage had seemingly been replaced with an obvious placeholder page for his old phone, described therin as "the artifact". No other pages or bookmarks working, all reporting DNS errors. All the social media apps were still present on the device, but none of them were able to connect with their services and would all quietly exit back to the desktop.
+
+On the page about "The Artifact", there are links to technical descriptions of the hardware, as well as lists of notes taken about the various photos and videos that were on the phone. Lists of which showed exotic technology and how it was being used, and various short informal descriptions of each. Fragments of his former life from the lens of people who did not understand it.
+
+
+In all this, Brad hits his limit, and starts to sob, saying "It's all gone, my whole life is gone; all lost in a world that no longer exists." He slumps over and continues sobbing, and Trey puts his arm around him and says, "Hey, I am still here for you." Brad leans into Trey, still sad, but in a way this is the closest to his true self he had been in a long time.
+
+Brad has no idea what to do with himself in this world, as everything he would do, and the reasons he would do it, had all been taken from him.
+
+Trey then pauses the show to give Brad a moment, staying by Brad's side to try to reassure him that even if the world he built for himself is gone, he still had him at least, and that things were going to be OK.
+
+Trey keeps it to himself how much the AIM alliance had agreed to pay them in royalties.
 
